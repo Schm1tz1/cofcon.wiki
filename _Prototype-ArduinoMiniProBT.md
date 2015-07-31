@@ -1,0 +1,1 @@
+This prototype was designed to be integrated into my GaggiaCC and hidden behind the pump. Configuration and parameter tuning is done via Android App and data ist transmitted over Bluetooth using a (cheap) HC-06 module.
