@@ -1,3 +1,0 @@
-Moo
-Meh
-Meow
